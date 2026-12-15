@@ -1,0 +1,8 @@
+[Unit]
+Description=Update cleveros website
+OnFailure=custom-failure-notify@%n.service
+
+[Service]
+Type=oneshot
+ExecStart=%h/src/C2H5OH_web/deploy/update.sh
+SyslogIdentifier=custom-cleveros-update

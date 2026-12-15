@@ -1,0 +1,24 @@
+# server 端專用，不依賴 repo 其他檔案。設定值放在 ~/.config/cleveros/env。
+name: cleveros
+
+services:
+  web:
+    image: ${CLEVEROS_IMAGE:-ghcr.io/bongo044152/c2h5oh_web:prod}
+    restart: unless-stopped
+    init: true
+    cpus: 1.0
+    mem_limit: 256m
+    memswap_limit: 256m
+    pids_limit: 64
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+    ports:
+      - "127.0.0.1:${CLEVEROS_PORT:-18120}:8080"
