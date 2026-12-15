@@ -6,13 +6,13 @@ services:
     image: ${CLEVEROS_IMAGE:-ghcr.io/bongo044152/c2h5oh_web:prod}
     restart: unless-stopped
     init: true
-    cpus: 1.0
-    mem_limit: 256m
-    memswap_limit: 256m
-    pids_limit: 64
+    cpus: 2.0
+    mem_limit: 512m
+    memswap_limit: 512m
+    pids_limit: 128
     read_only: true
     tmpfs:
-      - /tmp
+      - /tmp:size=64m
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     logging:
