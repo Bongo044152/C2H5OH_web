@@ -1,0 +1,136 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.stat div > span {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 0.93rem;
+}
+.stat strong {
+  display: block;
+  font-size: 2.1rem;
+  font-weight: 600;
+  margin-top: 0.5rem;
+}
+.stat small {
+  margin-left: 0.5rem;
+  color: var(--quiet);
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+.leader-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: 1rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+.leader-line svg {
+  color: var(--amber);
+}
+.leader-line strong {
+  color: var(--text);
+}
+.text-button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--cyan);
+  text-decoration: underline;
+  text-underline-offset: 0.2rem;
+}
+button.text-button:hover:not(:disabled) {
+  background: transparent;
+  color: #a3edf2;
+}
+.fleet-status tr[data-selected='true'] {
+  background: #18323f;
+}
+.stale {
+  display: block;
+  color: var(--amber);
+  margin-top: 0.25rem;
+}
+.meter {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.meter-rail {
+  display: block;
+  width: min(94px, 7vw);
+  min-width: 30px;
+  height: 5px;
+  overflow: hidden;
+  background: #2b3b47;
+  border-radius: 3px;
+}
+.meter-rail i {
+  display: block;
+  height: 100%;
+  background: var(--cyan);
+}
+.meter-rail.warn i {
+  background: var(--amber);
+}
+.normal-state {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  border-radius: 7px;
+  color: var(--green);
+  background: #132c2c;
+  padding: 0.9rem;
+  font-size: 0.92rem;
+}
+.normal-state.muted {
+  color: var(--muted);
+  background: var(--field);
+}
+.alert-summary {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  max-height: 220px;
+  overflow-y: auto;
+}
+.alert-summary a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  text-decoration: none;
+  color: var(--amber);
+  border-bottom: 1px solid var(--line);
+  padding: 0.5rem 0;
+}
+.alert-summary a span {
+  margin-left: auto;
+}
+@media (max-width: 700px) {
+  .stats {
+    gap: 0.4rem;
+  }
+  .stat {
+    padding: 0.7rem;
+  }
+  .stat > svg {
+    display: none;
+  }
+  .stat strong {
+    font-size: 1.45rem;
+  }
+  .stat small {
+    margin-left: 0.2rem;
+  }
+}

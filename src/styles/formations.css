@@ -1,0 +1,244 @@
+.formation-strip {
+  display: flex;
+  align-items: stretch;
+  gap: 0.68rem;
+  overflow-x: auto;
+  padding: 3px 2px 0.45rem;
+}
+.thumb-card,
+.add-target {
+  flex: 0 0 145px;
+  max-width: 170px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel-deep);
+  text-align: left;
+  padding: 0.45rem 0.6rem 0.65rem;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.18rem;
+}
+.thumb-card.active,
+.thumb-card.active:hover {
+  background: #142e39;
+  border-color: var(--cyan);
+}
+.thumb-card strong {
+  overflow-wrap: anywhere;
+}
+.thumb-meta {
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+.thumbnail {
+  height: 60px;
+  width: 100%;
+  color: var(--cyan);
+}
+.thumbnail circle {
+  fill: currentColor;
+}
+.thumb-grid,
+.thumb-axis {
+  fill: none;
+  stroke: #263a4a;
+  stroke-width: 0.8;
+}
+.thumb-axis {
+  stroke: #577281;
+}
+.add-target {
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-style: dashed;
+  color: var(--cyan);
+  background: transparent;
+}
+.formation-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.75rem;
+  margin-bottom: 1.15rem;
+}
+.formation-tools .field:first-child {
+  flex: 1 1 180px;
+  max-width: 360px;
+}
+.remove-target {
+  margin-left: auto;
+  color: var(--red);
+}
+.editor-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(300px, 1fr);
+  gap: 0.85rem;
+  align-items: start;
+}
+.chart-card,
+.coords {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--panel-deep);
+}
+.chart-bar,
+.chart-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  padding: 0.65rem 0.8rem;
+}
+.chart-bar {
+  min-height: 48px;
+  border-bottom: 1px solid var(--line);
+}
+.chart-bar h3 {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+}
+.chart-bar h3 svg {
+  color: var(--cyan);
+}
+.segmented {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 2px;
+  background: var(--field);
+}
+.segmented button {
+  padding: 0.25rem 0.47rem;
+  border: 0;
+  background: transparent;
+  font-size: 0.8rem;
+}
+.segmented button[aria-pressed='true'] {
+  color: var(--cyan);
+  background: #1c3846;
+}
+.plot-wrap {
+  position: relative;
+  background: #0c1925;
+}
+.plot {
+  display: block;
+  width: 100%;
+  touch-action: none;
+  user-select: none;
+}
+.plot.orbit {
+  cursor: grab;
+}
+.plot.orbit:active {
+  cursor: grabbing;
+}
+.plot .gridline {
+  stroke: #263848;
+}
+.plot .axisline {
+  stroke: #526d7c;
+}
+.plot .origin {
+  fill: var(--quiet);
+}
+.plot .tick {
+  fill: #8297a8;
+  font:
+    12px ui-monospace,
+    monospace;
+}
+.plot .axis-label {
+  fill: #aac2ce;
+  font:
+    13px ui-monospace,
+    monospace;
+}
+.plot-point {
+  cursor: grab;
+}
+.plot-point:active {
+  cursor: grabbing;
+}
+.plot-point text {
+  fill: #ccf3f4;
+  font:
+    13px ui-monospace,
+    monospace;
+  paint-order: stroke;
+  stroke: #0c1925;
+  stroke-width: 3px;
+}
+.plot-point .hit {
+  fill: transparent;
+}
+.plot-point .halo {
+  fill: #133a44;
+  stroke: #4695a4;
+}
+.plot-point .dot {
+  fill: var(--cyan);
+}
+.plot-point.selected .halo {
+  fill: #534229;
+  stroke: var(--amber);
+  stroke-width: 2px;
+}
+.plot-point.selected .dot {
+  fill: var(--amber);
+}
+.plot-empty {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  border-radius: 4px;
+  background: #122738;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+  pointer-events: none;
+}
+.chart-foot {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+.chart-foot button {
+  padding: 0.32rem;
+}
+.chart-foot .actions {
+  gap: 0.4rem;
+}
+.coord-scroll {
+  max-height: 360px;
+}
+.coords th {
+  position: sticky;
+  top: 0;
+}
+.coords td,
+.coords th {
+  padding: 0.5rem 0.35rem;
+}
+.coords td:first-child {
+  max-width: 8rem;
+}
+.coords input {
+  min-width: 3.4rem;
+  font-size: 0.85rem;
+  padding: 0.4rem;
+}
+.coords tr[data-selected='true'] {
+  background: #1a3541;
+}
+@media (max-width: 1100px) {
+  .editor-grid {
+    grid-template-columns: 1fr;
+  }
+}

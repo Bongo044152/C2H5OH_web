@@ -1,0 +1,85 @@
+.identity-strip {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem 1.5rem;
+  margin: 0.75rem 0 1rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+.identity-strip b {
+  color: var(--text);
+  font-weight: 600;
+  margin-left: 0.25rem;
+}
+.detail-banner {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--field);
+}
+.metric-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+.metric {
+  border-radius: 8px;
+  background: var(--panel-deep);
+  border: 1px solid var(--line);
+  padding: 1rem;
+}
+.metric h3,
+.reading-groups h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.metric h3 svg,
+.reading-groups h3 svg {
+  color: var(--cyan);
+}
+.metric strong {
+  display: block;
+  margin: 0.55rem 0;
+  font-size: 1.6rem;
+}
+.metric .meter-rail {
+  width: 100%;
+  height: 6px;
+}
+.metric .meter > .mono {
+  display: none;
+}
+.reading-groups {
+  margin-top: 1.4rem;
+}
+.readings {
+  margin: 0.5rem 0 0;
+}
+.readings > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--line-soft);
+  font-size: 0.87rem;
+}
+.readings dt {
+  color: var(--muted);
+}
+.readings dd {
+  text-align: right;
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+.test-select {
+  max-width: 230px;
+}
+.scenario-actions {
+  margin: 1rem 0;
+}

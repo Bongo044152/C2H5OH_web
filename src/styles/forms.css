@@ -1,0 +1,81 @@
+.count-field {
+  display: grid;
+  gap: 0.55rem;
+}
+.count-field label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.field-unit {
+  font-weight: 400;
+  color: var(--muted);
+}
+.counter {
+  display: flex;
+  align-items: center;
+  width: min(100%, 328px);
+  height: 49px;
+  padding: 5px;
+  border: 1px solid #41586b;
+  border-radius: 8px;
+  background: var(--field);
+}
+.counter:focus-within {
+  border-color: var(--cyan);
+}
+.counter.invalid {
+  border-color: var(--red);
+}
+.counter input {
+  width: 100%;
+  padding: 0.35rem 0.15rem;
+  text-align: center;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  font-size: 1.05rem;
+  font-variant-numeric: tabular-nums;
+}
+.counter button {
+  background: #1b2d3f;
+  width: 35px;
+  height: 35px;
+  padding: 0;
+  flex: 0 0 35px;
+}
+.count-actions {
+  align-items: center;
+}
+.fleet-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.2rem;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin: 0.5rem 0 1.3rem;
+}
+.fleet-tools .actions {
+  align-items: flex-end;
+}
+.fleet-tools input {
+  width: 10rem;
+}
+.ordinal {
+  color: var(--muted);
+  white-space: nowrap;
+}
+.ordinal svg {
+  margin-right: 0.25rem;
+}
+.table-note {
+  margin-top: 1rem;
+}
+.number-field {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+.number-field input {
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
